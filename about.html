@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>À propos - Entreprise ABC</title>
+  <style>
+    body {
+      font-family: "Segoe UI", sans-serif;
+      margin: 0;
+      padding: 0;
+      background-color: #f4f4f4;
+      color: #333;
+    }
+
+    header {
+      background-color: #0078D7;
+      color: white;
+      text-align: center;
+      padding: 50px 20px;
+    }
+
+    header h1 {
+      margin: 0;
+      font-size: 2.5em;
+    }
+
+    .container {
+      max-width: 1000px;
+      margin: 50px auto;
+      padding: 20px;
+      background: white;
+      border-radius: 10px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    }
+
+    .about {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 30px;
+    }
+
+    .about img {
+      width: 300px;
+      border-radius: 10px;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    }
+
+    .about-text {
+      flex: 1;
+      min-width: 250px;
+    }
+
+    .about-text h2 {
+      color: #0078D7;
+      margin-top: 0;
+    }
+
+    footer {
+      background: #333;
+      color: white;
+      text-align: center;
+      padding: 20px;
+      font-size: 0.9em;
+      margin-top: 50px;
+    }
+
+    @media (max-width: 768px) {
+      .about {
+        flex-direction: column;
+        text-align: center;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>À propos de nous</h1>
+    <p>Découvrez qui nous sommes et ce que nous faisons</p>
+  </header>
+
+  <div class="container">
+    <div class="about">
+      <img src="https://via.placeholder.com/300x300" alt="Notre équipe">
+      <div class="about-text">
+        <h2>Notre histoire</h2>
+        <p>
+          Fondée en 2015, <strong>Entreprise ABC</strong> est spécialisée dans le développement de solutions numériques innovantes. 
+          Notre mission est d’aider les entreprises à réussir leur transformation digitale grâce à des outils performants et intuitifs.
+        </p>
+        <p>
+          Nous croyons en une approche humaine, durable et transparente. Chaque projet est conçu avec passion, expertise et créativité.
+        </p>
+      </div>
+    </div>
+  </div>
+
+  <footer>
+    © 2025 Entreprise ABC – Tous droits réservés
+  </footer>
+</body>
+</html>
